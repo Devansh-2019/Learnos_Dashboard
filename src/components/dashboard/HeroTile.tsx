@@ -32,7 +32,7 @@ export function HeroTile({ streak }: HeroTileProps) {
           </span>
         </div>
         <h1 className="font-display text-2xl lg:text-3xl font-semibold text-text-primary mt-1 leading-tight">
-          {greeting}, <span className="text-transparent bg-clip-text bg-gradient-to-r from-accent-violet to-accent-cyan">Amaira Malik</span> 👋
+          {greeting}, <span className="text-transparent bg-clip-text bg-gradient-to-r from-accent-violet to-accent-cyan">Devansh</span> 👋
         </h1>
         <p className="text-text-secondary text-sm mt-1.5">
           Ready to level up today? You&apos;re on a roll.

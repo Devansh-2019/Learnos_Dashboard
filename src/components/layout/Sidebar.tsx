@@ -82,7 +82,7 @@ export function Sidebar() {
                 transition={{ duration: 0.15 }}
                 className="overflow-hidden"
               >
-                <p className="text-text-primary text-sm font-medium whitespace-nowrap">Amaira Malik</p>
+                <p className="text-text-primary text-sm font-medium whitespace-nowrap">Devansh</p>
                 <p className="text-text-muted text-xs whitespace-nowrap">SRM Institute</p>
               </motion.div>
             )}
